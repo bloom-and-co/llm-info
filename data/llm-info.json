@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-01T00:59:15.074Z","ref":"W/\"4962ba850c2f800240ec7880a8e94980480f9852c67a2a53ba6cf3f334a535bd\"","latest_new_model_at":"2026-11-25T12:29:45.754Z"},
-    "models_dev": {"fetched_at":"2026-12-01T00:59:15.240Z","etag":"W/\"8675829d03657f0a3904f001dd77445f\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
-    "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-11-30T02:48:38.815Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-11-30T02:48:38.804Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-11-30T02:48:38.804Z"}]}
+    "litellm": {"fetched_at":"2026-12-01T02:54:46.406Z","ref":"W/\"4962ba850c2f800240ec7880a8e94980480f9852c67a2a53ba6cf3f334a535bd\"","latest_new_model_at":"2026-11-25T12:29:45.754Z"},
+    "models_dev": {"fetched_at":"2026-12-01T02:54:46.540Z","etag":"W/\"bba6fa712c7f10d2603bdb2cfd6f0e3f\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
+    "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-01T02:54:54.181Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-01T02:54:54.162Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-01T02:54:54.162Z"}]}
   },
   "models": [
     {
@@ -12254,7 +12254,7 @@
       "provider": "anthropic",
       "id": "claude-sonnet-4-5",
       "mode": "chat",
-      "name": "Claude Sonnet 4.5 (latest)",
+      "name": "claude-sonnet-4-5",
       "aliases": [],
       "match": {
         "exact": [
@@ -12289,22 +12289,18 @@
         "parallel_tool_calls": null,
         "structured_output": true,
         "web_search": true,
-        "input_modalities": [
-          "image",
-          "pdf",
-          "text"
-        ],
+        "input_modalities": [],
         "output_modalities": [
           "text"
         ],
-        "temperature": true,
+        "temperature": null,
         "prompt_caching": true,
         "computer_use": true,
-        "context_window": 200000,
+        "context_window": null,
         "max_input_tokens": 200000,
         "max_output_tokens": 64000,
-        "knowledge_cutoff": "2025-01-31",
-        "release_date": "2025-09-29",
+        "knowledge_cutoff": null,
+        "release_date": null,
         "endpoints": null
       }
     },
@@ -12312,7 +12308,7 @@
       "provider": "anthropic",
       "id": "claude-sonnet-4-5-20250929",
       "mode": "chat",
-      "name": "Claude Sonnet 4.5",
+      "name": "claude-sonnet-4-5-20250929",
       "aliases": [],
       "match": {
         "exact": [
@@ -12347,22 +12343,18 @@
         "parallel_tool_calls": null,
         "structured_output": true,
         "web_search": true,
-        "input_modalities": [
-          "image",
-          "pdf",
-          "text"
-        ],
+        "input_modalities": [],
         "output_modalities": [
           "text"
         ],
-        "temperature": true,
+        "temperature": null,
         "prompt_caching": true,
         "computer_use": true,
-        "context_window": 200000,
+        "context_window": null,
         "max_input_tokens": 200000,
         "max_output_tokens": 64000,
-        "knowledge_cutoff": "2025-01-31",
-        "release_date": "2025-09-29",
+        "knowledge_cutoff": null,
+        "release_date": null,
         "endpoints": null
       }
     },
@@ -23140,6 +23132,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-01T00:59:15.381Z",
-  "version": "2026-12-01T00:59:15.381Z-30981ef04696"
+  "generated_at": "2026-12-01T02:54:54.254Z",
+  "version": "2026-12-01T02:54:54.254Z-1084d46370c0"
 }
