@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-02T18:35:37.013Z","ref":"W/\"f11aa4a59c0d2fa02a5436bd29dc8d7bf76fa99eadc2829df336b81354304d34\"","latest_new_model_at":"2026-11-25T12:29:45.754Z"},
-    "models_dev": {"fetched_at":"2026-12-02T18:35:37.223Z","etag":"W/\"8182b691c4b9b9eb466d777fe24a0af5\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
+    "litellm": {"fetched_at":"2026-12-03T00:57:54.805Z","ref":"W/\"4ee17186620070650333c3320951f8769354bd3ef31bd77c082f80a256b10290\"","latest_new_model_at":"2026-12-03T00:57:54.805Z"},
+    "models_dev": {"fetched_at":"2026-12-03T00:57:55.025Z","etag":"W/\"1a4ac2aa4f6b40fa04255a73b475f656\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-02T02:54:57.496Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-02T02:54:57.482Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-02T02:54:57.482Z"}]}
   },
   "models": [
@@ -6700,7 +6700,8 @@
             "prices": {
               "input": 40,
               "output": 150,
-              "cache_read": 4
+              "cache_read": 4,
+              "cache_write": 50
             }
           }
         ]
@@ -16318,6 +16319,59 @@
     },
     {
       "provider": "google",
+      "id": "gemini-4-live",
+      "mode": "realtime",
+      "name": "gemini-4-live",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gemini-4-live"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 0.75,
+        "output": 4.5,
+        "input_audio": 3,
+        "output_audio": 12,
+        "input_image": 1,
+        "per_web_search": 0.014
+      },
+      "modes": {},
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": true,
+        "reasoning_efforts": null,
+        "default_reasoning_effort": null,
+        "tool_call": true,
+        "parallel_tool_calls": null,
+        "structured_output": false,
+        "web_search": true,
+        "input_modalities": [
+          "audio",
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "audio",
+          "text"
+        ],
+        "temperature": null,
+        "prompt_caching": false,
+        "computer_use": null,
+        "context_window": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": 65536,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": [
+          "/v1/realtime"
+        ]
+      }
+    },
+    {
+      "provider": "google",
       "id": "gemini-4-neon",
       "mode": "chat",
       "name": "Gemini 4 Neon",
@@ -23079,6 +23133,11 @@
       "reason": "missing_required_price"
     },
     {
+      "provider": "google",
+      "model": "gemini-4-live-translate",
+      "reason": "missing_required_price"
+    },
+    {
       "provider": "x-ai",
       "model": "grok-voice-2.0",
       "reason": "missing_required_price"
@@ -23104,6 +23163,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-02T18:35:37.351Z",
-  "version": "2026-12-02T18:35:37.351Z-0a5964ba181c"
+  "generated_at": "2026-12-03T00:57:55.127Z",
+  "version": "2026-12-03T00:57:55.127Z-c2919507a380"
 }
