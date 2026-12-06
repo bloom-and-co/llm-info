@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-05T18:24:03.621Z","ref":"W/\"809ad5d75ce865d5b139d845b457d93e414815aa292e644d7240babedc1e856f\"","latest_new_model_at":"2026-12-03T00:57:54.805Z"},
-    "models_dev": {"fetched_at":"2026-12-05T18:24:03.792Z","etag":"W/\"ad5aa53f66923a23e4cb2c5ebb115017\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
+    "litellm": {"fetched_at":"2026-12-06T18:24:01.487Z","ref":"W/\"028df9a24a1ebae0e189926b4e2c8ad3d561e8f93e26296535fea8264d960bbf\"","latest_new_model_at":"2026-12-03T00:57:54.805Z"},
+    "models_dev": {"fetched_at":"2026-12-06T18:24:01.817Z","etag":"W/\"72516abebfb4db9954fea3e0b9e96d89\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-06T02:48:58.777Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-06T02:48:58.764Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-06T02:48:58.764Z"}]}
   },
   "models": [
@@ -3192,7 +3192,7 @@
         "context_window": 400000,
         "max_input_tokens": 272000,
         "max_output_tokens": 128000,
-        "knowledge_cutoff": "2024-05-30",
+        "knowledge_cutoff": "2024-05-31",
         "release_date": "2025-08-07",
         "endpoints": [
           "/v1/chat/completions",
@@ -3341,7 +3341,7 @@
         "context_window": 400000,
         "max_input_tokens": 272000,
         "max_output_tokens": 128000,
-        "knowledge_cutoff": "2024-05-30",
+        "knowledge_cutoff": "2024-05-31",
         "release_date": "2025-08-07",
         "endpoints": [
           "/v1/chat/completions",
@@ -23092,6 +23092,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-05T18:24:03.938Z",
-  "version": "2026-12-05T18:24:03.938Z-1899d265ade3"
+  "generated_at": "2026-12-06T18:24:01.904Z",
+  "version": "2026-12-06T18:24:01.904Z-3436a5930739"
 }
