@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-06T18:24:01.487Z","ref":"W/\"028df9a24a1ebae0e189926b4e2c8ad3d561e8f93e26296535fea8264d960bbf\"","latest_new_model_at":"2026-12-03T00:57:54.805Z"},
-    "models_dev": {"fetched_at":"2026-12-06T18:24:01.817Z","etag":"W/\"72516abebfb4db9954fea3e0b9e96d89\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
+    "litellm": {"fetched_at":"2026-12-08T18:26:20.847Z","ref":"W/\"6407e93b1fec72eef2dda2171c25fd62292ce1a6ad2a9b1c40013803615afb2c\"","latest_new_model_at":"2026-12-08T18:26:20.847Z"},
+    "models_dev": {"fetched_at":"2026-12-08T18:26:21.168Z","etag":"W/\"bc0d60229eeae8460db4eda3de3f22ef\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-08T02:48:35.144Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-08T02:48:35.126Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-08T02:48:35.126Z"}]}
   },
   "models": [
@@ -17311,6 +17311,72 @@
     },
     {
       "provider": "google",
+      "id": "gemini-nano-banana-3",
+      "mode": "image_generation",
+      "name": "gemini-nano-banana-3",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gemini-nano-banana-3"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 1.5,
+        "output": 7.5,
+        "output_image": 30,
+        "per_image": 0.0336,
+        "per_web_search": 0.014
+      },
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 3.75,
+            "output_image": 15
+          }
+        }
+      },
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": true,
+        "reasoning_efforts": [
+          "none",
+          "minimal",
+          "medium",
+          "high"
+        ],
+        "default_reasoning_effort": null,
+        "tool_call": false,
+        "parallel_tool_calls": null,
+        "structured_output": false,
+        "web_search": true,
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "image",
+          "text"
+        ],
+        "temperature": null,
+        "prompt_caching": false,
+        "computer_use": null,
+        "context_window": null,
+        "max_input_tokens": 131072,
+        "max_output_tokens": 65536,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": [
+          "/v1/chat/completions",
+          "/v1/images/generations",
+          "/v1/images/edits"
+        ]
+      }
+    },
+    {
+      "provider": "google",
       "id": "gemini-omni-1.1-flash",
       "mode": "chat",
       "name": "gemini-omni-1.1-flash",
@@ -19118,7 +19184,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19174,7 +19258,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19230,7 +19332,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -19286,7 +19406,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19342,7 +19480,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19398,7 +19554,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -19454,7 +19628,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19510,7 +19702,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -19566,7 +19776,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19622,7 +19850,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19678,7 +19924,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -19734,7 +19998,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19790,7 +20072,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -19846,7 +20146,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -19902,7 +20220,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -20134,7 +20470,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -20192,7 +20546,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -20250,7 +20622,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -20308,7 +20698,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -20516,7 +20924,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -20720,7 +21146,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.16,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 2,
+                  "output": 4,
+                  "cache_read": 0.32
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -21024,6 +21468,23 @@
         ]
       },
       "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.6,
+            "output": 4.8,
+            "cache_read": 0.24,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 3.2,
+                  "output": 9.6,
+                  "cache_read": 0.48
+                }
+              }
+            ]
+          }
+        },
         "priority": {
           "prices": {
             "input": 4,
@@ -21104,7 +21565,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.6,
+            "output": 4.8,
+            "cache_read": 0.24,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 3.2,
+                  "output": 9.6,
+                  "cache_read": 0.48
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -21579,7 +22058,25 @@
           }
         ]
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.6,
+            "output": 4.8,
+            "cache_read": 0.24,
+            "tiers": [
+              {
+                "above_input_tokens": 200000,
+                "prices": {
+                  "input": 3.2,
+                  "output": 9.6,
+                  "cache_read": 0.48
+                }
+              }
+            ]
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -23092,6 +23589,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-06T18:24:01.904Z",
-  "version": "2026-12-06T18:24:01.904Z-3436a5930739"
+  "generated_at": "2026-12-08T18:26:21.312Z",
+  "version": "2026-12-08T18:26:21.312Z-9690788aeb68"
 }
