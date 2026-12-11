@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-10T18:30:26.665Z","ref":"W/\"b16918e89956cf17e876a24e7c0f9f150b11bae69af59c43aef6b91637eca505\"","latest_new_model_at":"2026-12-08T18:26:20.847Z"},
-    "models_dev": {"fetched_at":"2026-12-10T18:30:26.809Z","etag":"W/\"a372d69a6c399ea63a7c5312627c340c\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
+    "litellm": {"fetched_at":"2026-12-11T00:48:26.579Z","ref":"W/\"65c125626c9abb1e20449602c188b60c29c18d033cd32932ec6472526301f53f\"","latest_new_model_at":"2026-12-11T00:48:26.579Z"},
+    "models_dev": {"fetched_at":"2026-12-11T00:48:26.740Z","etag":"W/\"6270deb88e3c06d095ba43b814dcba35\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-10T02:50:35.898Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-10T02:50:35.890Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-10T02:50:35.890Z"}]}
   },
   "models": [
@@ -17875,6 +17875,99 @@
     },
     {
       "provider": "google",
+      "id": "gemini-transcribe-1",
+      "mode": "audio_transcription",
+      "name": "gemini-transcribe-1",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gemini-transcribe-1"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 1.25,
+        "output": 7.5,
+        "input_audio": 1.25
+      },
+      "modes": {},
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": false,
+        "reasoning_efforts": null,
+        "default_reasoning_effort": null,
+        "tool_call": false,
+        "parallel_tool_calls": null,
+        "structured_output": false,
+        "web_search": null,
+        "input_modalities": [
+          "audio",
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "temperature": null,
+        "prompt_caching": false,
+        "computer_use": null,
+        "context_window": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": [
+          "/v1/audio/transcriptions"
+        ]
+      }
+    },
+    {
+      "provider": "google",
+      "id": "gemini-transcribe-live-1",
+      "mode": "audio_transcription",
+      "name": "gemini-transcribe-live-1",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gemini-transcribe-live-1"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 2.5,
+        "output": 15,
+        "input_audio": 2.5
+      },
+      "modes": {},
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": false,
+        "reasoning_efforts": null,
+        "default_reasoning_effort": null,
+        "tool_call": false,
+        "parallel_tool_calls": null,
+        "structured_output": false,
+        "web_search": null,
+        "input_modalities": [
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "temperature": null,
+        "prompt_caching": false,
+        "computer_use": null,
+        "context_window": null,
+        "max_input_tokens": 32768,
+        "max_output_tokens": 8192,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": [
+          "/v1/realtime"
+        ]
+      }
+    },
+    {
+      "provider": "google",
       "id": "gemma-3-27b-it",
       "mode": "chat",
       "name": "gemma-3-27b-it",
@@ -23601,6 +23694,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-10T18:30:26.948Z",
-  "version": "2026-12-10T18:30:26.948Z-9e91a088490b"
+  "generated_at": "2026-12-11T00:48:26.834Z",
+  "version": "2026-12-11T00:48:26.834Z-65a4e7e65db2"
 }
