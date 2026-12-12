@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-11T00:48:26.579Z","ref":"W/\"65c125626c9abb1e20449602c188b60c29c18d033cd32932ec6472526301f53f\"","latest_new_model_at":"2026-12-11T00:48:26.579Z"},
-    "models_dev": {"fetched_at":"2026-12-11T00:48:26.740Z","etag":"W/\"6270deb88e3c06d095ba43b814dcba35\"","latest_new_model_at":"2026-11-19T00:42:29.628Z"},
+    "litellm": {"fetched_at":"2026-12-12T00:48:12.992Z","ref":"W/\"3e00a626cef6ae855f3ae863b30e8cfbf1b157dbf1e3bbf2f4e297299f2a5a8e\"","latest_new_model_at":"2026-12-12T00:48:12.992Z"},
+    "models_dev": {"fetched_at":"2026-12-12T00:48:13.137Z","etag":"W/\"748778930aa7eafd9067b9c754b204b8\"","latest_new_model_at":"2026-12-12T00:48:13.137Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-11T02:51:07.718Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-11T02:51:07.706Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-11T02:51:07.706Z"}]}
   },
   "models": [
@@ -8005,6 +8005,133 @@
         "knowledge_cutoff": "2026-06-01",
         "release_date": "2026-11-24",
         "endpoints": [
+          "/v1/responses"
+        ]
+      }
+    },
+    {
+      "provider": "openai",
+      "id": "gpt-6.3-astra",
+      "mode": "chat",
+      "name": "GPT-6.3 Astra",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gpt-6.3-astra"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "input_audio": 8,
+        "tiers": [
+          {
+            "above_input_tokens": 272000,
+            "prices": {
+              "input": 16,
+              "output": 60,
+              "cache_read": 0.8,
+              "cache_write": 20
+            }
+          }
+        ],
+        "per_web_search": 0.01
+      },
+      "modes": {
+        "priority": {
+          "prices": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tiers": [
+              {
+                "above_input_tokens": 272000,
+                "prices": {
+                  "input": 32,
+                  "output": 120,
+                  "cache_read": 1.6,
+                  "cache_write": 40
+                }
+              }
+            ]
+          }
+        },
+        "batch": {
+          "prices": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2,
+            "cache_write": 5,
+            "tiers": [
+              {
+                "above_input_tokens": 272000,
+                "prices": {
+                  "input": 8,
+                  "output": 30,
+                  "cache_read": 0.4,
+                  "cache_write": 10
+                }
+              }
+            ]
+          }
+        },
+        "fast": {
+          "prices": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input_audio": 16
+          },
+          "request": {
+            "body": {
+              "service_tier": "priority"
+            }
+          }
+        }
+      },
+      "region_uplift": {
+        "us": 1.1,
+        "eu": 1.1
+      },
+      "capabilities": {
+        "reasoning": true,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": null,
+        "tool_call": true,
+        "parallel_tool_calls": true,
+        "structured_output": true,
+        "web_search": true,
+        "input_modalities": [
+          "audio",
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "temperature": false,
+        "prompt_caching": true,
+        "computer_use": true,
+        "context_window": 1050000,
+        "max_input_tokens": 922000,
+        "max_output_tokens": 128000,
+        "knowledge_cutoff": "2026-05-18",
+        "release_date": "2026-12-11",
+        "endpoints": [
+          "/v1/chat/completions",
+          "/v1/batch",
           "/v1/responses"
         ]
       }
@@ -23694,6 +23821,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-11T00:48:26.834Z",
-  "version": "2026-12-11T00:48:26.834Z-65a4e7e65db2"
+  "generated_at": "2026-12-12T00:48:13.254Z",
+  "version": "2026-12-12T00:48:13.254Z-e870b6c8c5da"
 }
