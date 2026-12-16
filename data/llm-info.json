@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-12T18:28:15.067Z","ref":"W/\"5269faf34e2d2475fce7a3e95010e94cd4b3936dfcaf99c90948ca9a11a1ca13\"","latest_new_model_at":"2026-12-12T00:48:12.992Z"},
-    "models_dev": {"fetched_at":"2026-12-12T18:28:15.206Z","etag":"W/\"19ff37ad87f55a22daed67eb35d77332\"","latest_new_model_at":"2026-12-12T18:28:15.206Z"},
+    "litellm": {"fetched_at":"2026-12-16T00:40:48.645Z","ref":"W/\"bcff9a820339bc007aea150c92b12a995babeaa9f71bab0c2ae509b8b2ade8aa\"","latest_new_model_at":"2026-12-16T00:40:48.645Z"},
+    "models_dev": {"fetched_at":"2026-12-16T00:40:48.735Z","etag":"W/\"3b59c3e79d5ebb68045ac5a263495edb\"","latest_new_model_at":"2026-12-12T18:28:15.206Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-15T02:51:33.481Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-15T02:51:33.480Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-15T02:51:33.480Z"}]}
   },
   "models": [
@@ -6866,9 +6866,29 @@
               "cache_write": 0.25
             }
           }
-        ]
+        ],
+        "per_web_search": 0.01
       },
       "modes": {
+        "priority": {
+          "prices": {
+            "input": 0.2,
+            "output": 1,
+            "cache_read": 0.02,
+            "cache_write": 0.25,
+            "tiers": [
+              {
+                "above_input_tokens": 272000,
+                "prices": {
+                  "input": 0.4,
+                  "output": 1.5,
+                  "cache_read": 0.04,
+                  "cache_write": 0.5
+                }
+              }
+            ]
+          }
+        },
         "fast": {
           "prices": {
             "input": 0.2,
@@ -6883,7 +6903,10 @@
           }
         }
       },
-      "region_uplift": {},
+      "region_uplift": {
+        "us": 1.1,
+        "eu": 1.1
+      },
       "capabilities": {
         "reasoning": true,
         "reasoning_efforts": [
@@ -6896,9 +6919,9 @@
         ],
         "default_reasoning_effort": null,
         "tool_call": true,
-        "parallel_tool_calls": null,
+        "parallel_tool_calls": true,
         "structured_output": true,
-        "web_search": null,
+        "web_search": true,
         "input_modalities": [
           "image",
           "pdf",
@@ -6908,14 +6931,16 @@
           "text"
         ],
         "temperature": true,
-        "prompt_caching": null,
-        "computer_use": null,
+        "prompt_caching": true,
+        "computer_use": true,
         "context_window": 1050000,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
         "knowledge_cutoff": "2026-05-18",
         "release_date": "2026-12-11",
-        "endpoints": null
+        "endpoints": [
+          "/v1/responses"
+        ]
       }
     },
     {
@@ -7549,9 +7574,29 @@
               "cache_write": 2.5
             }
           }
-        ]
+        ],
+        "per_web_search": 0.01
       },
       "modes": {
+        "priority": {
+          "prices": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "tiers": [
+              {
+                "above_input_tokens": 272000,
+                "prices": {
+                  "input": 4,
+                  "output": 15,
+                  "cache_read": 0.2,
+                  "cache_write": 5
+                }
+              }
+            ]
+          }
+        },
         "fast": {
           "prices": {
             "input": 2,
@@ -7566,7 +7611,10 @@
           }
         }
       },
-      "region_uplift": {},
+      "region_uplift": {
+        "us": 1.1,
+        "eu": 1.1
+      },
       "capabilities": {
         "reasoning": true,
         "reasoning_efforts": [
@@ -7579,9 +7627,9 @@
         ],
         "default_reasoning_effort": null,
         "tool_call": true,
-        "parallel_tool_calls": null,
+        "parallel_tool_calls": true,
         "structured_output": true,
-        "web_search": null,
+        "web_search": true,
         "input_modalities": [
           "image",
           "pdf",
@@ -7591,14 +7639,16 @@
           "text"
         ],
         "temperature": true,
-        "prompt_caching": null,
-        "computer_use": null,
+        "prompt_caching": true,
+        "computer_use": true,
         "context_window": 1050000,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
         "knowledge_cutoff": "2026-06-01",
         "release_date": "2026-12-11",
-        "endpoints": null
+        "endpoints": [
+          "/v1/responses"
+        ]
       }
     },
     {
@@ -8273,9 +8323,27 @@
               "cache_write": 20
             }
           }
-        ]
+        ],
+        "per_web_search": 0.01
       },
       "modes": {
+        "priority": {
+          "prices": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "tiers": [
+              {
+                "above_input_tokens": 272000,
+                "prices": {
+                  "input": 32,
+                  "output": 120,
+                  "cache_read": 1.6
+                }
+              }
+            ]
+          }
+        },
         "fast": {
           "prices": {
             "input": 16,
@@ -8290,7 +8358,10 @@
           }
         }
       },
-      "region_uplift": {},
+      "region_uplift": {
+        "us": 1.1,
+        "eu": 1.1
+      },
       "capabilities": {
         "reasoning": true,
         "reasoning_efforts": [
@@ -8302,9 +8373,9 @@
         ],
         "default_reasoning_effort": null,
         "tool_call": true,
-        "parallel_tool_calls": null,
+        "parallel_tool_calls": true,
         "structured_output": true,
-        "web_search": null,
+        "web_search": true,
         "input_modalities": [
           "audio",
           "image",
@@ -8315,14 +8386,16 @@
           "text"
         ],
         "temperature": false,
-        "prompt_caching": null,
-        "computer_use": null,
+        "prompt_caching": true,
+        "computer_use": true,
         "context_window": 1050000,
         "max_input_tokens": 922000,
         "max_output_tokens": 128000,
         "knowledge_cutoff": "2026-05-18",
         "release_date": "2026-12-11",
-        "endpoints": null
+        "endpoints": [
+          "/v1/responses"
+        ]
       }
     },
     {
@@ -16873,6 +16946,58 @@
     },
     {
       "provider": "google",
+      "id": "gemini-decision-2",
+      "mode": "other",
+      "name": "gemini-decision-2",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gemini-decision-2"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 0.1,
+        "output": 0
+      },
+      "modes": {
+        "priority": {
+          "prices": {
+            "input": 0.18
+          }
+        }
+      },
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": false,
+        "reasoning_efforts": null,
+        "default_reasoning_effort": null,
+        "tool_call": false,
+        "parallel_tool_calls": false,
+        "structured_output": false,
+        "web_search": false,
+        "input_modalities": [
+          "audio",
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [],
+        "temperature": null,
+        "prompt_caching": false,
+        "computer_use": false,
+        "context_window": null,
+        "max_input_tokens": 262144,
+        "max_output_tokens": null,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": [
+          "/v1/decisions"
+        ]
+      }
+    },
+    {
+      "provider": "google",
       "id": "gemini-embedding-001",
       "mode": "embedding",
       "name": "Gemini Embedding 001",
@@ -18693,6 +18818,52 @@
         "context_window": null,
         "max_input_tokens": 131072,
         "max_output_tokens": 8192,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": null
+      }
+    },
+    {
+      "provider": "google",
+      "id": "lyria-4",
+      "mode": "chat",
+      "name": "lyria-4",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "lyria-4"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 0,
+        "output": 0,
+        "per_image": 0.1
+      },
+      "modes": {},
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": false,
+        "reasoning_efforts": null,
+        "default_reasoning_effort": null,
+        "tool_call": false,
+        "parallel_tool_calls": null,
+        "structured_output": false,
+        "web_search": false,
+        "input_modalities": [
+          "audio",
+          "text"
+        ],
+        "output_modalities": [
+          "audio",
+          "text"
+        ],
+        "temperature": null,
+        "prompt_caching": false,
+        "computer_use": null,
+        "context_window": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
         "knowledge_cutoff": null,
         "release_date": null,
         "endpoints": null
@@ -23984,6 +24155,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-12T18:28:15.321Z",
-  "version": "2026-12-12T18:28:15.321Z-988c2947d460"
+  "generated_at": "2026-12-16T00:40:48.833Z",
+  "version": "2026-12-16T00:40:48.833Z-7131a1dfb8e9"
 }
