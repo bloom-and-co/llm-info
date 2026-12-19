@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-18T18:24:43.157Z","ref":"W/\"df3da7744d1225402133e3ae4a69bc8f3802deaba28a7c9f0c3856b1b11befdc\"","latest_new_model_at":"2026-12-18T18:24:43.157Z"},
-    "models_dev": {"fetched_at":"2026-12-18T18:24:43.462Z","etag":"W/\"41539bc41aa1dc29590ff165a6daf0f6\"","latest_new_model_at":"2026-12-18T18:24:43.462Z"},
+    "litellm": {"fetched_at":"2026-12-19T00:36:36.763Z","ref":"W/\"1f61679921fb7b343683b59c49810f514bfbc4b85a7af67e7ab4f2fd13d15042\"","latest_new_model_at":"2026-12-19T00:36:36.763Z"},
+    "models_dev": {"fetched_at":"2026-12-19T00:36:36.934Z","etag":"W/\"fe018e415c5cfc566fe7d12aa477d613\"","latest_new_model_at":"2026-12-18T18:24:43.462Z"},
     "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-18T02:48:32.230Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-18T02:48:32.218Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-18T02:48:32.218Z"}]}
   },
   "models": [
@@ -16604,6 +16604,83 @@
     },
     {
       "provider": "google",
+      "id": "gemini-4-helium-eap",
+      "mode": "chat",
+      "name": "gemini-4-helium-eap",
+      "aliases": [],
+      "match": {
+        "exact": [
+          "gemini-4-helium-eap"
+        ],
+        "dated_suffix": true
+      },
+      "prices": {
+        "input": 1.5,
+        "output": 7.5,
+        "reasoning": 7.5,
+        "cache_read": 0.075,
+        "per_web_search": 0.014
+      },
+      "modes": {
+        "priority": {
+          "prices": {
+            "input": 2.7,
+            "output": 13.5,
+            "cache_read": 0.135
+          }
+        },
+        "flex": {
+          "prices": {
+            "input": 0.75,
+            "output": 3.75,
+            "cache_read": 0.0375
+          }
+        },
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 3.75,
+            "cache_read": 0.0375
+          }
+        }
+      },
+      "region_uplift": {},
+      "capabilities": {
+        "reasoning": true,
+        "reasoning_efforts": [
+          "xhigh",
+          "minimal"
+        ],
+        "default_reasoning_effort": null,
+        "tool_call": true,
+        "parallel_tool_calls": true,
+        "structured_output": true,
+        "web_search": true,
+        "input_modalities": [
+          "audio",
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "temperature": null,
+        "prompt_caching": true,
+        "computer_use": true,
+        "context_window": null,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "knowledge_cutoff": null,
+        "release_date": null,
+        "endpoints": [
+          "/v1/chat/completions",
+          "/v1/completions"
+        ]
+      }
+    },
+    {
+      "provider": "google",
       "id": "gemini-4-hydrogen",
       "mode": "chat",
       "name": "Gemini 4 Hydrogen",
@@ -24359,6 +24436,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-18T18:24:43.565Z",
-  "version": "2026-12-18T18:24:43.565Z-278044119bcb"
+  "generated_at": "2026-12-19T00:36:37.081Z",
+  "version": "2026-12-19T00:36:37.081Z-b18e293b7f78"
 }
