@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "sources": {
-    "litellm": {"fetched_at":"2026-12-22T00:38:17.479Z","ref":"W/\"7f75068b0f7125f2b9704df3c93528a7c84ee3331df3e2b45999cdb8c98f5c82\"","latest_new_model_at":"2026-12-22T00:38:17.479Z"},
-    "models_dev": {"fetched_at":"2026-12-22T00:38:17.652Z","etag":"W/\"89e1842fa520f3a8d4af3478ccf6b356\"","latest_new_model_at":"2026-12-22T00:38:17.652Z"},
-    "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-21T02:48:45.336Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-21T02:48:45.328Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-21T02:48:45.328Z"}]}
+    "litellm": {"fetched_at":"2026-12-22T02:48:17.435Z","ref":"W/\"8ee42705f1451a3b9106b7cb23dcba47608cfae6d3eff187656a76becc8c8057\"","latest_new_model_at":"2026-12-22T00:38:17.479Z"},
+    "models_dev": {"fetched_at":"2026-12-22T02:48:17.582Z","etag":"W/\"65b938f1b978e0f147475a08c966e123\"","latest_new_model_at":"2026-12-22T00:38:17.652Z"},
+    "price_watch": {"url":"https://llm-price-watch.hangar.fctry.jp/verify","source_url":"https://elevenlabs.io/pricing","fetched_at":"2026-12-22T02:48:23.141Z","verified_at":"2026-11-24T02:48:56.174Z","latest_new_model_at":"2026-10-16T11:04:42.525Z","models":[{"id":"audio-isolation","feature":"Voice Isolator","prices":{"per_input_audio_second":16.666666666666668},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"eleven_flash_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"eleven_flash_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"eleven_multilingual_v2","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"eleven_text_to_sound_v2","feature":"Sound Effects","prices":{"per_output_audio_second":10},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"eleven_turbo_v2","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"eleven_turbo_v2_5","feature":"Flash / Turbo","prices":{"per_character":0.5},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"eleven_v3","feature":"Text to Speech","prices":{"per_character":1},"verified_at":"2026-11-24T02:48:56.174Z"},{"id":"scribe_v1","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"scribe_v1_experimental","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"scribe_v2","feature":"Scribe v2","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"scribe_v2_medical","feature":"Scribe v2 Medical","prices":{"per_input_audio_second":0.40404040404040403},"verified_at":"2026-12-22T02:48:23.128Z"},{"id":"scribe_v2_realtime","feature":"Scribe v2 Realtime","prices":{"per_input_audio_second":0.4444444444444444},"verified_at":"2026-12-22T02:48:23.128Z"}]}
   },
   "models": [
     {
@@ -23,7 +23,15 @@
         "output": 30,
         "cache_read": 0.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2.5,
+            "output": 15,
+            "cache_read": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -131,7 +139,15 @@
         "input": 3,
         "output": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.5,
+            "output": 6,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -177,7 +193,15 @@
         "input": 3,
         "output": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.5,
+            "output": 6,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -391,7 +415,15 @@
         "input": 3,
         "output": 6
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.5,
+            "output": 3,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -432,7 +464,15 @@
         "input": 3,
         "output": 6
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.5,
+            "output": 3,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -473,7 +513,15 @@
         "input": 3,
         "output": 6
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.5,
+            "output": 3,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -514,7 +562,15 @@
         "input": 30,
         "output": 60
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 15,
+            "output": 30,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -756,7 +812,16 @@
         "output": 15,
         "cache_write": 1.875
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.875,
+            "output": 7.5,
+            "cache_read": 0,
+            "cache_write": 0.9375
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -897,7 +962,15 @@
         "input": 0.5,
         "output": 1.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 0.75,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -1034,7 +1107,15 @@
         "input": 3,
         "output": 4
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.5,
+            "output": 2,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -1075,7 +1156,15 @@
         "input": 30,
         "output": 60
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 15,
+            "output": 30,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -1164,7 +1253,15 @@
         "input": 10,
         "output": 30
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 5,
+            "output": 15,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -1205,7 +1302,15 @@
         "input": 10,
         "output": 30
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 5,
+            "output": 15,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -1948,7 +2053,16 @@
         "input_audio": 40,
         "output_audio": 80
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -1991,7 +2105,16 @@
         "input_audio": 40,
         "output_audio": 80
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2164,7 +2287,16 @@
         "input_audio": 10,
         "output_audio": 20
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.075,
+            "output": 0.3,
+            "cache_read": 0,
+            "input_audio": 0.075
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2209,7 +2341,16 @@
         "output_audio": 20,
         "cache_audio_write": 0.3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.15,
+            "input_audio": 0.3
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2349,7 +2490,16 @@
         "output": 5,
         "input_audio": 3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 2.5,
+            "cache_read": 0,
+            "input_audio": 0.625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2393,7 +2543,16 @@
         "output": 5,
         "input_audio": 3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 2.5,
+            "cache_read": 0,
+            "input_audio": 0.625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2437,7 +2596,16 @@
         "output": 5,
         "input_audio": 3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 2.5,
+            "cache_read": 0,
+            "input_audio": 0.625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2481,7 +2649,15 @@
         "output": 10,
         "output_audio": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 5,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2528,7 +2704,15 @@
         "output": 10,
         "output_audio": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 5,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2575,7 +2759,15 @@
         "output": 10,
         "output_audio": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 5,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2722,7 +2914,16 @@
         "output": 10,
         "input_audio": 6
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2766,7 +2967,16 @@
         "output": 10,
         "input_audio": 6
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -2958,7 +3168,15 @@
         "output": 10,
         "cache_read": 0.125
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -3009,7 +3227,15 @@
         "output": 10,
         "cache_read": 0.125
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -3057,7 +3283,15 @@
         "output": 10,
         "cache_read": 0.125
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -3501,7 +3735,15 @@
         "cache_read": 0.125,
         "per_web_search": 0.01
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -3546,7 +3788,15 @@
         "cache_read": 0.125,
         "per_web_search": 0.01
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -3756,7 +4006,15 @@
         "output": 10,
         "cache_read": 0.125
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -3804,7 +4062,15 @@
         "output": 10,
         "cache_read": 0.125
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -3851,7 +4117,15 @@
         "output": 10,
         "cache_read": 0.125
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 5,
+            "cache_read": 0.0625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -3898,7 +4172,15 @@
         "output": 2,
         "cache_read": 0.025
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.125,
+            "output": 1,
+            "cache_read": 0.0125
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -4117,7 +4399,15 @@
         "output": 14,
         "cache_read": 0.175
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.875,
+            "output": 7,
+            "cache_read": 0.0875
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -4165,7 +4455,15 @@
         "output": 14,
         "cache_read": 0.175
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.875,
+            "output": 7,
+            "cache_read": 0.0875
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -4328,7 +4626,15 @@
         "output": 14,
         "cache_read": 0.175
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.875,
+            "output": 7,
+            "cache_read": 0.0875
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -4383,6 +4689,13 @@
             "input": 3.5,
             "output": 28,
             "cache_read": 0.35
+          }
+        },
+        "batch": {
+          "prices": {
+            "input": 0.875,
+            "output": 7,
+            "cache_read": 0.0875
           }
         },
         "fast": {
@@ -5437,7 +5750,15 @@
         "output": 75,
         "cache_read": 1.25
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 6.25,
+            "output": 37.5,
+            "cache_read": 0.625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -5479,7 +5800,15 @@
         "output": 75,
         "cache_read": 1.25
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 6.25,
+            "output": 37.5,
+            "cache_read": 0.625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -8545,7 +8874,16 @@
         "input_audio": 32,
         "output_audio": 64
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -8597,7 +8935,16 @@
         "input_audio": 32,
         "output_audio": 64
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -8646,7 +8993,16 @@
         "input_audio": 32,
         "output_audio": 64
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -8698,7 +9054,16 @@
         "input_audio": 10,
         "output_audio": 20
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0,
+            "input_audio": 0.3
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -8750,7 +9115,16 @@
         "input_audio": 10,
         "output_audio": 20
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0,
+            "input_audio": 0.3
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -8802,7 +9176,16 @@
         "input_audio": 10,
         "output_audio": 20
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0,
+            "input_audio": 0.3
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9004,7 +9387,8 @@
           "prices": {
             "input": 2.5,
             "cache_read": 0.63,
-            "input_image": 5
+            "input_image": 5,
+            "output_image": 20
           }
         }
       },
@@ -9286,7 +9670,16 @@
         "output_image": 30,
         "cache_image_read": 2
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2.5,
+            "cache_read": 0.625,
+            "output_image": 15,
+            "cache_image_read": 1
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9390,7 +9783,16 @@
         "output_image": 30,
         "cache_image_read": 2
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2.5,
+            "cache_read": 0.625,
+            "output_image": 15,
+            "cache_image_read": 1
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9494,7 +9896,16 @@
         "output_image": 30,
         "cache_image_read": 2
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2.5,
+            "cache_read": 0.625,
+            "output_image": 15,
+            "cache_image_read": 1
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9659,7 +10070,18 @@
         "cache_audio_read": 0.4,
         "cache_audio_write": 0.4
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2,
+            "output": 8,
+            "cache_read": 0.2,
+            "input_audio": 2,
+            "cache_image_read": 0.25,
+            "cache_audio_read": 0.2
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9714,7 +10136,18 @@
         "cache_audio_read": 0.4,
         "cache_audio_write": 0.4
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2,
+            "output": 8,
+            "cache_read": 0.2,
+            "input_audio": 2,
+            "cache_image_read": 0.25,
+            "cache_audio_read": 0.2
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9769,7 +10202,18 @@
         "cache_audio_read": 0.4,
         "cache_audio_write": 0.4
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2,
+            "output": 12,
+            "cache_read": 0.2,
+            "input_audio": 2,
+            "cache_image_read": 0.25,
+            "cache_audio_read": 0.2
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9824,7 +10268,18 @@
         "cache_audio_read": 0.4,
         "cache_audio_write": 0.4
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2,
+            "output": 12,
+            "cache_read": 0.2,
+            "input_audio": 2,
+            "cache_image_read": 0.25,
+            "cache_audio_read": 0.2
+          }
+        }
+      },
       "region_uplift": {
         "us": 1.1,
         "eu": 1.1
@@ -9882,7 +10337,18 @@
         "cache_audio_read": 0.3,
         "cache_audio_write": 0.3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.03,
+            "input_audio": 0.3,
+            "cache_image_read": 0.04,
+            "cache_audio_read": 0.15
+          }
+        }
+      },
       "region_uplift": {
         "us": 1.1,
         "eu": 1.1
@@ -9940,7 +10406,18 @@
         "cache_audio_read": 0.4,
         "cache_audio_write": 0.4
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2,
+            "output": 8,
+            "cache_read": 0.2,
+            "input_audio": 2,
+            "cache_image_read": 0.25,
+            "cache_audio_read": 0.2
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -9995,7 +10472,18 @@
         "cache_audio_read": 0.3,
         "cache_audio_write": 0.3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.03,
+            "input_audio": 0.3,
+            "cache_image_read": 0.04,
+            "cache_audio_read": 0.15
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -10050,7 +10538,18 @@
         "cache_audio_read": 0.3,
         "cache_audio_write": 0.3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.03,
+            "input_audio": 0.3,
+            "cache_image_read": 0.04,
+            "cache_audio_read": 0.15
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -10099,7 +10598,15 @@
         "output": 25,
         "cache_read": 0.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2.5,
+            "output": 12.5,
+            "cache_read": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -10141,7 +10648,15 @@
         "output": 25,
         "cache_read": 0.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 2.5,
+            "output": 12.5,
+            "cache_read": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -10533,7 +11048,15 @@
         "output": 40,
         "cache_read": 2.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 5,
+            "output": 20,
+            "cache_read": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -10581,7 +11104,15 @@
         "output": 40,
         "cache_read": 2.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 5,
+            "output": 20,
+            "cache_read": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -10965,7 +11496,15 @@
         "output": 8,
         "cache_read": 0.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 4,
+            "cache_read": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -11013,7 +11552,15 @@
         "output": 8,
         "cache_read": 0.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 4,
+            "cache_read": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -11412,7 +11959,15 @@
         "input": 0.1,
         "output": 0
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.05,
+            "output": 0,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -12090,7 +12645,16 @@
         "cache_write_1h": 20,
         "per_web_search": 0.01
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 5,
+            "output": 25,
+            "cache_read": 0.5,
+            "cache_write": 6.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -13660,7 +14224,8 @@
           "prices": {
             "input": 0.15,
             "output": 1.25,
-            "output_image": 15
+            "output_image": 15,
+            "input_audio": 0.5
           }
         },
         "priority": {
@@ -13844,7 +14409,16 @@
         "input_audio": 0.3,
         "per_web_search": 0.035
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.05,
+            "output": 0.2,
+            "cache_read": 0.005,
+            "input_audio": 0.05
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -13899,7 +14473,16 @@
         "output_audio": 12,
         "input_image": 3
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0,
+            "input_audio": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -13940,7 +14523,16 @@
         "input_audio": 3,
         "output_audio": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0,
+            "input_audio": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -13989,7 +14581,16 @@
         "input_audio": 3,
         "output_audio": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0,
+            "input_audio": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -14038,7 +14639,16 @@
         "input_audio": 3,
         "output_audio": 12
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0,
+            "input_audio": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -14089,7 +14699,16 @@
         "input_audio": 1,
         "per_web_search": 0.035
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.15,
+            "output": 1.25,
+            "cache_read": 0.015,
+            "input_audio": 0.15
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -14198,7 +14817,8 @@
       "modes": {
         "batch": {
           "prices": {
-            "input": 0.25
+            "input": 0.25,
+            "output": 5
           }
         }
       },
@@ -14366,7 +14986,8 @@
         "batch": {
           "prices": {
             "input": 0.5,
-            "output": 10
+            "output": 10,
+            "input_audio": 0.35
           }
         }
       },
@@ -14416,7 +15037,8 @@
       "modes": {
         "batch": {
           "prices": {
-            "input": 0.5
+            "input": 0.5,
+            "output": 10
           }
         }
       },
@@ -15188,6 +15810,14 @@
         "per_web_search": 0.014
       },
       "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.125,
+            "output": 0.75,
+            "cache_read": 0.0125,
+            "input_audio": 0.25
+          }
+        },
         "priority": {
           "prices": {
             "input": 0.45,
@@ -15200,14 +15830,6 @@
             "input": 0.125,
             "output": 0.75,
             "cache_read": 0.0125
-          }
-        },
-        "batch": {
-          "prices": {
-            "input": 0.125,
-            "output": 0.75,
-            "cache_read": 0.0125,
-            "input_audio": 0.25
           }
         }
       },
@@ -15264,7 +15886,16 @@
         "input_image": 1,
         "per_web_search": 0.014
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.375,
+            "output": 2.25,
+            "cache_read": 0,
+            "input_audio": 0.375
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -15639,7 +16270,8 @@
           "prices": {
             "input": 0.75,
             "output": 4.5,
-            "cache_read": 0.075
+            "cache_read": 0.075,
+            "input_audio": 0.75
           }
         }
       },
@@ -15782,7 +16414,16 @@
         "input_audio": 3.5,
         "output_audio": 21
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.75,
+            "output": 10.5,
+            "cache_read": 0,
+            "input_audio": 1.75
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -15829,7 +16470,16 @@
         "output": 12,
         "input_audio": 2
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 6,
+            "cache_read": 0,
+            "input_audio": 1
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -15876,7 +16526,16 @@
         "output": 21,
         "input_audio": 3.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.75,
+            "output": 10.5,
+            "cache_read": 0,
+            "input_audio": 1.75
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -15922,7 +16581,16 @@
         "output": 21,
         "input_audio": 3.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.75,
+            "output": 10.5,
+            "cache_read": 0,
+            "input_audio": 1.75
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -15968,7 +16636,16 @@
         "output": 12,
         "input_audio": 2
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1,
+            "output": 6,
+            "cache_read": 0,
+            "input_audio": 1
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -16462,7 +17139,16 @@
         "input_image": 1,
         "per_web_search": 0.014
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.375,
+            "output": 2.25,
+            "cache_read": 0,
+            "input_audio": 0.375
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -16515,7 +17201,16 @@
         "input_image": 1,
         "per_web_search": 0.014
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.375,
+            "output": 2.25,
+            "cache_read": 0,
+            "input_audio": 0.375
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -16961,7 +17656,16 @@
         "input_image": 1,
         "per_web_search": 0.014
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.375,
+            "output": 2.25,
+            "cache_read": 0,
+            "input_audio": 0.375
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -17171,7 +17875,15 @@
         "input": 0.1,
         "output": 0
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.05,
+            "output": 0,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -17218,6 +17930,13 @@
         "output": 0
       },
       "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.05,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
         "priority": {
           "prices": {
             "input": 0.18
@@ -17272,7 +17991,8 @@
       "modes": {
         "batch": {
           "prices": {
-            "input": 0.12
+            "input": 0.12,
+            "output": 0
           }
         }
       },
@@ -17324,6 +18044,7 @@
         "batch": {
           "prices": {
             "input": 0.1,
+            "output": 0,
             "input_audio": 3.25,
             "input_image": 0.225
           }
@@ -17381,6 +18102,7 @@
         "batch": {
           "prices": {
             "input": 0.1,
+            "output": 0,
             "input_audio": 3.25,
             "input_image": 0.225
           }
@@ -17480,7 +18202,16 @@
         ],
         "per_web_search": 0.035
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.15,
+            "output": 1.25,
+            "cache_read": 0.015,
+            "input_audio": 0.15
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -17734,7 +18465,15 @@
         "input": 0.35,
         "output": 1.05
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.175,
+            "output": 0.525,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -17775,7 +18514,15 @@
         "input": 0.35,
         "output": 1.05
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.175,
+            "output": 0.525,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -17907,7 +18654,18 @@
         "cache_audio_read": 0.15,
         "per_web_search": 0.014
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.375,
+            "output": 2.25,
+            "cache_read": 0.01875,
+            "input_audio": 0.375,
+            "cache_image_read": 0.025,
+            "cache_audio_read": 0.075
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -17965,7 +18723,16 @@
         "input_image": 3,
         "per_web_search": 0.035
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0,
+            "input_audio": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -18019,7 +18786,16 @@
         "input_image": 3,
         "per_web_search": 0.035
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0,
+            "input_audio": 0.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -18070,7 +18846,15 @@
         "cache_read": 0.075,
         "per_web_search": 0.014
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 3.75,
+            "cache_read": 0.0375
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -18275,7 +19059,16 @@
         "reasoning": 9,
         "input_audio": 1.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 4.5,
+            "cache_read": 0,
+            "input_audio": 0.75
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -18325,7 +19118,15 @@
         "output": 9,
         "reasoning": 9
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 4.5,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -18375,7 +19176,15 @@
         "reasoning": 9,
         "input_image": 1.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 4.5,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -18426,7 +19235,16 @@
         "reasoning": 9,
         "input_audio": 1.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 4.5,
+            "cache_read": 0,
+            "input_audio": 0.75
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -18597,7 +19415,16 @@
         "cache_read": 0,
         "input_audio": 1
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.15,
+            "output": 1.25,
+            "cache_read": 0,
+            "input_audio": 0.15
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": true,
@@ -18761,7 +19588,16 @@
         "output": 7.5,
         "input_audio": 1.25
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.625,
+            "output": 3.75,
+            "cache_read": 0,
+            "input_audio": 0.625
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -18808,7 +19644,16 @@
         "output": 15,
         "input_audio": 2.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 1.25,
+            "output": 7.5,
+            "cache_read": 0,
+            "input_audio": 1.25
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -18983,7 +19828,15 @@
         "output": 9,
         "input_image": 1.5
       },
-      "modes": {},
+      "modes": {
+        "batch": {
+          "prices": {
+            "input": 0.75,
+            "output": 4.5,
+            "cache_read": 0
+          }
+        }
+      },
       "region_uplift": {},
       "capabilities": {
         "reasoning": false,
@@ -19404,7 +20257,8 @@
         "batch": {
           "prices": {
             "input": 1,
-            "output": 6
+            "output": 6,
+            "output_image": 60
           }
         }
       },
@@ -24616,6 +25470,6 @@
       "reason": "missing_required_price"
     }
   ],
-  "generated_at": "2026-12-22T00:38:17.791Z",
-  "version": "2026-12-22T00:38:17.791Z-699d19a1a521"
+  "generated_at": "2026-12-22T02:48:23.291Z",
+  "version": "2026-12-22T02:48:23.291Z-b104e8df9012"
 }
